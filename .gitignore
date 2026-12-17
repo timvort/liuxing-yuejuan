@@ -1,0 +1,73 @@
+# Python
+venv*/
+__pycache__/
+*.pyc
+
+# 打包产物
+build*/
+dist/
+*.zip
+
+# 运行数据（白名单放行的三个真实扫描件是回归测试输入件，体积小、不可再生）
+scans/*
+data/
+subjects/
+questions/
+日志.txt
+!scans/模板扫描_test.png
+!scans/英语模板/
+scans/英语模板/*
+!scans/英语模板/side1/
+!scans/英语模板/side2/
+scans/英语模板/side1/*
+!scans/英语模板/side1/page_001.jpg
+scans/英语模板/side2/*
+!scans/英语模板/side2/page_001.jpg
+
+# dist 数据备份快照（3GB+，只留本地，不进库）
+dist-data-backup-*/
+
+# output：只进脚本/自检存档，调试图与产物不进库
+# （json 白名单已取消 2026-10-29：识别结果快照 ab_/fine_/verify_ 等都含
+#   学生考号/姓名，属学生数据一律不入库；确要入库的用 git add -f 单独加）
+output/*
+!output/*.py
+!output/*.txt
+!output/*.md
+!output/*.csv
+# v1.30.12 整理：实验产物（大批扫描件/调试图/诊断输出/历史自检记录）
+# 统一挪到 output/_archive/ 下，顶层只留脚本与少量必需数据文件。
+# _archive 整体不入库
+!output/_archive/
+output/_archive/*
+# 20261030 物理批空白题诊断目录：只进 .py 脚本，含学生姓名/涂点的
+# 裁图（png/jpg/json）一律不入库（整理前在顶层，整理后在 _archive 下，
+# 两个位置都放行，脚本挪了也不丢）
+!output/diag_phys1030/
+output/diag_phys1030/*
+!output/diag_phys1030/*.py
+!output/_archive/diag_phys1030/
+output/_archive/diag_phys1030/*
+!output/_archive/diag_phys1030/*.py
+
+# 侧打包临时目录
+dist_new/
+
+# 学生数据（隐私）：文件留本地，不入库
+名单模板.csv
+portrait.db
+output/名单_*.csv
+recovery-20261029/
+
+# config.json：机器相关（f1234/Tim 路径不同），各机本地维护，永不入库
+config.json
+
+# v1.30.13 英语 OCR 训练资产
+# dataset/ 是学生答题样本（格图 + 识别文本）——**含学生数据，不入库**
+ocr_engine/dataset/
+# models/cell_clf.json 是训练产物（可由 dataset 重训生成），不入库；
+# 需要分发时用 build_exe.py 同步进 dist
+ocr_engine/models/
+
+# 智能体工作区记忆（本地）
+.workbuddy/

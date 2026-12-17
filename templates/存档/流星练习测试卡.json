@@ -1,0 +1,161 @@
+{
+  "name": "流星练习测试卡",
+  "created": "2026-10-13 23:37:29",
+  "dpi": 300,
+  "auto_align": true,
+  "pages": [
+    "front"
+  ],
+  "grids": {
+    "student_no": {
+      "origin_x": 0.694444,
+      "origin_y": 0.117047,
+      "step_x": 0.03125,
+      "step_y": 0.012605,
+      "radius": 0.006944,
+      "rows": 10,
+      "cols": 9,
+      "value_axis": "rows",
+      "value_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "page": "front"
+    },
+    "choices": [
+      {
+        "origin_x": 0.043403,
+        "origin_y": 0.282113,
+        "step_x": 0.028646,
+        "step_y": 0.016206,
+        "radius": 0.007378,
+        "rows": 15,
+        "cols": 4,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "value_labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "page": "front"
+      },
+      {
+        "origin_x": 0.377604,
+        "origin_y": 0.282113,
+        "step_x": 0.028646,
+        "step_y": 0.016206,
+        "radius": 0.007378,
+        "rows": 15,
+        "cols": 4,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "value_labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "page": "front"
+      },
+      {
+        "origin_x": 0.711806,
+        "origin_y": 0.282113,
+        "step_x": 0.028646,
+        "step_y": 0.016206,
+        "radius": 0.007378,
+        "rows": 15,
+        "cols": 4,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "value_labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "page": "front"
+      }
+    ]
+  },
+  "sub_score_grids": {
+    "主观1": {
+      "origin_x": 0.130208,
+      "origin_y": 0.591236,
+      "step_x": 0.027778,
+      "step_y": 0.013806,
+      "radius": 0.00651,
+      "rows": 10,
+      "cols": 2,
+      "value_axis": "rows",
+      "value_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "page": "front"
+    },
+    "主观2": {
+      "origin_x": 0.564236,
+      "origin_y": 0.591236,
+      "step_x": 0.027778,
+      "step_y": 0.013806,
+      "radius": 0.00651,
+      "rows": 10,
+      "cols": 2,
+      "value_axis": "rows",
+      "value_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "page": "front"
+    }
+  },
+  "essay_regions": {},
+  "score_scheme": {
+    "objective_per_question": 1.0,
+    "objective_points": {},
+    "subjective_max": {
+      "主观1": 20,
+      "主观2": 20
+    },
+    "full_score": 85,
+    "subjective_mode": "omr"
+  }
+}

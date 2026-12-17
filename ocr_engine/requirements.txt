@@ -1,0 +1,5 @@
+rapidocr>=3.0
+rapidocr-onnxruntime>=1.4.4
+onnxruntime>=1.17
+opencv-python-headless>=4.9
+numpy
