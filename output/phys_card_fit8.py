@@ -9,7 +9,7 @@ import itertools
 import cv2
 import numpy as np
 
-CALIB = r"C:\Users\Tim\脚本\本地阅卷\output\phys_card_calib_20261104"
+CALIB = r"C:\liuxing-yuejuan\output\phys_card_calib_20261104"
 img = cv2.imdecode(np.fromfile(os.path.join(CALIB, "card_001.png"),
                                dtype=np.uint8), cv2.IMREAD_COLOR)
 H, W = img.shape[:2]

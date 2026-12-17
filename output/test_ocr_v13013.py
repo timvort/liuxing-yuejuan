@@ -10,7 +10,7 @@
   5. 打包接线：spec hiddenimports 含 app.local_ocr / ocr_engine，
      build_exe.py 会同步 models/，app.local_ocr 能定位到打包版布局。
 
-用法：venv-TIM-WORK/Scripts/python.exe output/test_ocr_v13013.py
+用法：venv/Scripts/python.exe output/test_ocr_v13013.py
 """
 import json
 import os

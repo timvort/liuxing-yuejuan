@@ -2,17 +2,17 @@
 """套准校验修复 A/B 基线快照：物理批全量 + 英语批抽样，修复前后各跑一次。
 用法：python snapshot_reg.py <输出json>"""
 import sys, os, json, glob
-sys.path.insert(0, r"C:\Users\Tim\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 from app import omr
 from app.image_prep import looks_color
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     os.path.dirname(__file__), "baseline_reg.json")
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 PHYS_TPL = json.load(open(os.path.join(
     BASE, "templates", "通用课时练习卡.json"), encoding="utf-8"))
 ENG_TPL = json.load(open(
-    r"C:\Users\Tim\脚本\本地阅卷\templates\英语答题卡.json", encoding="utf-8"))
+    r"C:\liuxing-yuejuan\templates\英语答题卡.json", encoding="utf-8"))
 SEG = [{"start": 1, "end": 8, "type": "多选", "pts": 5.0, "partial": 3.0}]
 
 snap = {}

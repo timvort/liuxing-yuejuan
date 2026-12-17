@@ -2,14 +2,14 @@
 """回归：桌面快捷方式跑最新源码，且数据仍取 dist/流星阅卷/data。
 
 跑法：
-    venv-TIM-WORK/Scripts/python.exe output/test_latest_shortcut.py
+    venv/Scripts/python.exe output/test_latest_shortcut.py
 """
 import os
 import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PY = os.path.join(ROOT, "venv-TIM-WORK", "Scripts", "python.exe")
+PY = os.path.join(ROOT, "venv", "Scripts", "python.exe")
 DATA = os.path.join(ROOT, "dist", "流星阅卷", "data")
 LNK = os.path.join(os.environ.get("USERPROFILE", ""), "Desktop",
                    "流星阅卷.lnk")

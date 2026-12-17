@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from app.llm_client import LocalLLM, resolve_api_key
 
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 if not os.path.isfile(os.path.join(BASE, "config.json")):
     print("SKIP dist 配置不在（真机验证脚本，需带密钥的便携包）")
     sys.exit(0)

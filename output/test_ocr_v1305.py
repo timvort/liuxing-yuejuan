@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v1.30.5 回归：填空判分二级容错 close_match/match_answers。
 
-跑法：venv-TIM-WORK/Scripts/python.exe output/test_ocr_v1305.py
+跑法：venv/Scripts/python.exe output/test_ocr_v1305.py
 """
 import os
 import sys

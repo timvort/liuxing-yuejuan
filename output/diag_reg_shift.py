@@ -7,7 +7,7 @@ import sys
 import cv2
 import numpy as np
 
-ROOT = "G:/教育项目总汇/本地阅卷"
+ROOT = "C:/liuxing-yuejuan"
 sys.path.insert(0, ROOT)
 from app import omr  # noqa: E402
 from app.image_prep import looks_color, dropout_red  # noqa: E402
@@ -77,6 +77,6 @@ for name in ("page_007.jpg",):
                            int(rr), (0, 0, 255) if gi == 1 else (255, 0, 0), 2)
             cv2.putText(dbg, "Q%d" % q, (int(ox - 60), int(oy + i * sy)),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 0), 2)
-    outp = "G:/教育项目总汇/本地阅卷/output/dbg_" + name.replace(".jpg", ".png")
+    outp = "C:/liuxing-yuejuan/output/dbg_" + name.replace(".jpg", ".png")
     cv2.imencode(".png", dbg[300:1050, 500:1550])[1].tofile(outp)
     print("  debug image:", outp)

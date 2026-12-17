@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
 """放大渲染问题区域：画标称格心（绿）与 reg 平移后格心（红）+ 原图墨迹。"""
 import sys, os, json
-sys.path.insert(0, r"C:\Users\Tim\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 import numpy as np
 import cv2
 from app import omr
 
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 TPL_PATH = os.path.join(BASE, "templates", "通用课时练习卡.json")
 BATCH = os.path.join(BASE, "scans", "物理", "20261030_084737")
-OUT = r"C:\Users\Tim\脚本\本地阅卷\output\diag_phys1030"
+OUT = r"C:\liuxing-yuejuan\output\diag_phys1030"
 template = json.load(open(TPL_PATH, encoding="utf-8"))
 
 CASES = [

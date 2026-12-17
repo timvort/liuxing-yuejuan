@@ -5,7 +5,7 @@ import os
 import sys
 from collections import Counter
 
-ROOT = "G:/教育项目总汇/本地阅卷"
+ROOT = "C:/liuxing-yuejuan"
 sys.path.insert(0, ROOT)
 from app import grading  # noqa: E402
 from app.subjects import SubjectStore  # noqa: E402

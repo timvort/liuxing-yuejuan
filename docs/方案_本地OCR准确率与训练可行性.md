@@ -249,35 +249,35 @@ p015 q65  固定='atmLitidus' 安全='amLitidus'
 
 ```bash
 # 主实验：准确率分层 + 训练可行性 + Oracle 上界（单一口径）
-venv-TIM-WORK/Scripts/python.exe output/exp_ocr_final.py
+venv/Scripts/python.exe output/exp_ocr_final.py
 
 # 训练路线对照（跨卷 0% 的证据）
-venv-TIM-WORK/Scripts/python.exe output/exp_train_vs_fuzzy.py
+venv/Scripts/python.exe output/exp_train_vs_fuzzy.py
 
 # 标签噪声
-venv-TIM-WORK/Scripts/python.exe output/exp_label_noise.py
+venv/Scripts/python.exe output/exp_label_noise.py
 
 # 遮题号比例扫描（A 卷真值）
-venv-TIM-WORK/Scripts/python.exe output/exp_prep_tuning.py
+venv/Scripts/python.exe output/exp_prep_tuning.py
 
 # 遮题号的留出验证（B 卷）+ 裁切图目视
-venv-TIM-WORK/Scripts/python.exe output/exp_mask_holdout.py
+venv/Scripts/python.exe output/exp_mask_holdout.py
 
 # 换模型对比（两个模型要分进程跑，内存不够同时驻留）
-venv-TIM-WORK/Scripts/python.exe output/exp_rec_model.py small
-venv-TIM-WORK/Scripts/python.exe output/exp_rec_model.py medium
+venv/Scripts/python.exe output/exp_rec_model.py small
+venv/Scripts/python.exe output/exp_rec_model.py medium
 
 # 混淆感知距离的留出验证（结论：不上）
-venv-TIM-WORK/Scripts/python.exe output/exp_confuse_holdout.py
+venv/Scripts/python.exe output/exp_confuse_holdout.py
 
 # ★ 遮题号三方案正面对比（固定 0.12 / 固定 0.18 / 安全自适应）
-venv-TIM-WORK/Scripts/python.exe output/exp_mask_strategies2.py
+venv/Scripts/python.exe output/exp_mask_strategies2.py
 
 # ★ 安全自适应复核：逐格明细 + 削到手写 0 格 + B 卷正确口径
-venv-TIM-WORK/Scripts/python.exe output/exp_safe_mask_verify.py
+venv/Scripts/python.exe output/exp_safe_mask_verify.py
 
 # ★ 安全自适应 vs 固定 0.18 的 B 卷逐格判分差异溯源
-venv-TIM-WORK/Scripts/python.exe output/exp_safe_vs_fixed_diff.py
+venv/Scripts/python.exe output/exp_safe_vs_fixed_diff.py
 ```
 
 ---

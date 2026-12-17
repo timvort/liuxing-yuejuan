@@ -188,5 +188,5 @@ def convert(path, out_path=None):
 
 if __name__ == "__main__":
     src = sys.argv[1] if len(sys.argv) > 1 else \
-        r"C:\Users\f1234\Desktop\通用答题卡模板.txt.###"
+        r"C:\liuxing-yuejuan\通用答题卡模板.txt.###"
     convert(src)

@@ -9,7 +9,7 @@
 用假的 win32print 注入（不依赖本机是否装打印机 / 是否 Windows），确定性验证。
 
 跑法：
-    venv-TIM-WORK/Scripts/python.exe output/test_printer_resolve.py
+    venv/Scripts/python.exe output/test_printer_resolve.py
 """
 import os
 import sys

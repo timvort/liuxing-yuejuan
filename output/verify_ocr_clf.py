@@ -16,7 +16,7 @@
 另外留一法自评会虚高约 10 个百分点，**别用它的数字对外报**。
 
 用法：
-    venv-TIM-WORK/Scripts/python.exe output/verify_ocr_clf.py
+    venv/Scripts/python.exe output/verify_ocr_clf.py
 """
 import collections
 import os

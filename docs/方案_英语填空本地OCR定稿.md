@@ -250,28 +250,28 @@ judge(rec, accept, paper_candidates=..., threshold=2, on_low_conf="wrong")
 
 ```bash
 # 模糊匹配 + 拒识阈值
-venv-TIM-WORK/Scripts/python.exe output/exp_fuzzy_match2.py
+venv/Scripts/python.exe output/exp_fuzzy_match2.py
 
 # 人工标注真值 → 混淆矩阵（82 格）
-venv-TIM-WORK/Scripts/python.exe output/exp_gt_confusion.py
+venv/Scripts/python.exe output/exp_gt_confusion.py
 
 # ⚠ 用户裁定的代价量化（三口径对照：精确 / 拒识 / 全判）
-venv-TIM-WORK/Scripts/python.exe output/exp_no_reject.py
+venv/Scripts/python.exe output/exp_no_reject.py
 
 # 整带 vs 逐格
-venv-TIM-WORK/Scripts/python.exe output/exp_band_vs_cell.py
+venv/Scripts/python.exe output/exp_band_vs_cell.py
 
 # 「为什么不能按总样本数」（旧结论，仍成立）
-venv-TIM-WORK/Scripts/python.exe output/exp_why_not_total.py
+venv/Scripts/python.exe output/exp_why_not_total.py
 
 # 回归：模糊匹配判分（含 on_low_conf 策略断言）
-venv-TIM-WORK/Scripts/python.exe output/test_fuzzy_match.py
+venv/Scripts/python.exe output/test_fuzzy_match.py
 
 # 回归：fill_ocr 接线（几何 / 算分口径 / 三条旧路径未动）
-venv-TIM-WORK/Scripts/python.exe output/test_fill_ocr.py
+venv/Scripts/python.exe output/test_fill_ocr.py
 
 # 端到端：真实英语卡上跑通 fill_ocr
-venv-TIM-WORK/Scripts/python.exe output/verify_fill_ocr.py
+venv/Scripts/python.exe output/verify_fill_ocr.py
 ```
 
 人工标注真值在 `output/exp_gt_confusion.py` 的 `GT_102753` 字典里

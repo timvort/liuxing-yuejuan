@@ -13,12 +13,12 @@ import sys
 import numpy as np
 import cv2
 
-sys.path.insert(0, r"C:\Users\Tim\Desktop\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 from app import omr, template as tmpl
 
-IMG = r"C:\Users\Tim\Desktop\通用答题卡.jpg"
-OUT = r"C:\Users\Tim\Desktop\脚本\本地阅卷\output"
-TPL_JSON = r"C:\Users\Tim\Desktop\脚本\本地阅卷\templates\通用课时练习卡.json"
+IMG = r"C:\liuxing-yuejuan\通用答题卡.jpg"
+OUT = r"C:\liuxing-yuejuan\output"
+TPL_JSON = r"C:\liuxing-yuejuan\templates\通用课时练习卡.json"
 
 img = omr.load_image(IMG)
 H, W = img.shape[:2]

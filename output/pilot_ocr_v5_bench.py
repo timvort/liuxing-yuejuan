@@ -4,7 +4,7 @@
 对比与人工裁决。
 
 用法：
-  生产 venv:  venv-TIM-WORK/Scripts/python.exe output/pilot_ocr_v5_bench.py rapid
+  生产 venv:  venv/Scripts/python.exe output/pilot_ocr_v5_bench.py rapid
   测试 venv:  venv-paddle-test/Scripts/python.exe output/pilot_ocr_v5_bench.py paddle
 输出：output/pilot_fill/bench_<rapid|paddle>.json
 """

@@ -8,7 +8,7 @@
 唯一来源）→ 行均匀守卫方案否决，改为模板级开关：黑印模板声明
 no_faint_rescue，红印卡默认不变。
 
-跑法：venv-TIM-WORK/Scripts/python.exe output/test_v1306.py
+跑法：venv/Scripts/python.exe output/test_v1306.py
   1) 黑白化真卡：普通模板空块出幽灵（有效性与审计一致），
      no_faint_rescue 模板零新增幽灵（开关在真实数据上生效）；
   2) 红印卡救援保留：全白卡单行真淡涂 / 同选项连答 5 行淡涂都救出

@@ -4,12 +4,12 @@
 2) page_005 / page_081 去掉大块涂点后重测平移；
 3) 去掉 reg 平移后重识别 7 张问题卡，看空白是否消失。"""
 import sys, os, json
-sys.path.insert(0, r"C:\Users\Tim\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 import numpy as np
 import cv2
 from app import omr
 
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 TPL_PATH = os.path.join(BASE, "templates", "通用课时练习卡.json")
 BATCH = os.path.join(BASE, "scans", "物理", "20261030_084737")
 template = json.load(open(TPL_PATH, encoding="utf-8"))

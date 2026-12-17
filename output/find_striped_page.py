@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""F-GAME 存档批逐页普查：按 fix_stripe_defects 完整判据（窄带+纸面+边距守卫）
+"""old-pc 存档批逐页普查：按 fix_stripe_defects 完整判据（窄带+纸面+边距守卫）
 找出"单一干净竖条纹"的页。"""
 import os
 import sys
@@ -68,7 +68,7 @@ def analyze(img, min_dev=10.0, max_band=48):
 
 batches = ("20261014_125924", "20261014_131156", "20261014_224620",
            "20261014_225358", "20261014_224755", "20261014_232133")
-ROOT = os.path.join("build-F-GAME", "_data_backup", "scans")
+ROOT = os.path.join("build-old-pc", "_data_backup", "scans")
 for b in batches:
     print(f"== {b} ==")
     for p in sorted(glob.glob(os.path.join(ROOT, b, "page_*.jpg"))):

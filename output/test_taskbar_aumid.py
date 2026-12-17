@@ -81,7 +81,7 @@ def main():
         # 目录段写丢，导致快捷方式目标失效、双击打不开。
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         from make_desktop_shortcut import _native_create_lnk
-        pyw = os.path.join(ROOT, "venv-TIM-WORK", "Scripts", "pythonw.exe")
+        pyw = os.path.join(ROOT, "venv", "Scripts", "pythonw.exe")
         target = pyw if os.path.exists(pyw) else sys.executable
         _native_create_lnk(tmp, target,
                            '"%s"' % os.path.join(ROOT, "run_latest.py"),

@@ -6,9 +6,9 @@
 没有引用」的那些图，不碰有效样本。
 
 用法：
-    venv-TIM-WORK/Scripts/python.exe output/clean_ocr_dataset.py            # 只报告
-    venv-TIM-WORK/Scripts/python.exe output/clean_ocr_dataset.py --delete    # 真删（慢）
-    venv-TIM-WORK/Scripts/python.exe output/clean_ocr_dataset.py --delete --fast
+    venv/Scripts/python.exe output/clean_ocr_dataset.py            # 只报告
+    venv/Scripts/python.exe output/clean_ocr_dataset.py --delete    # 真删（慢）
+    venv/Scripts/python.exe output/clean_ocr_dataset.py --delete --fast
         # --fast 走 PowerShell 的 .NET File.Delete：4333 张约 12 秒，
         # 不带 --fast 的 Python os.remove 在本机被环境拖到 ~9 张/分钟。
 

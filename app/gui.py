@@ -8222,7 +8222,7 @@ def _ensure_desktop_shortcut():
         _exe_dir = os.path.dirname(os.path.abspath(sys.executable))
         _src = os.path.dirname(os.path.dirname(_exe_dir))
         if (os.path.exists(os.path.join(_src, "run_latest.py"))
-                and os.path.exists(os.path.join(_src, "venv-TIM-WORK",
+                and os.path.exists(os.path.join(_src, "venv",
                                                 "Scripts", "pythonw.exe"))):
             return
     except Exception:

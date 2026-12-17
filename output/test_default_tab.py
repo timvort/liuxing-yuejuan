@@ -2,7 +2,7 @@
 """回归：启动后默认打开「标准答案」页。
 
 跑法：
-    venv-TIM-WORK/Scripts/python.exe output/test_default_tab.py
+    venv/Scripts/python.exe output/test_default_tab.py
 """
 import os
 import sys

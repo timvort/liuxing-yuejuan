@@ -13,7 +13,7 @@
   实验 4  同一总数：5000 条怎么分配，决定了实际能用多少
 
 运行：
-    venv-TIM-WORK/Scripts/python.exe output/exp_why_not_total.py
+    venv/Scripts/python.exe output/exp_why_not_total.py
 """
 import collections
 import os

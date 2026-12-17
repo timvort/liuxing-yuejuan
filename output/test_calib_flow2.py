@@ -76,7 +76,7 @@ shot("calib_A_syn")
 
 # ========== B. 真实手绘卡：手动框选 ==========
 FakeForm.overrides = {}   # 清掉 A 阶段的弹窗覆盖，恢复"直接点确定"
-IMG = r"C:\Users\Tim\Desktop\通用答题卡.jpg"
+IMG = r"C:\liuxing-yuejuan\通用答题卡.jpg"
 if not os.path.exists(IMG):
     print("SKIP B 段：桌面标定图「通用答题卡.jpg」已不在"
           "（B 段是真实手绘卡的手动框选流程，需那张图）")

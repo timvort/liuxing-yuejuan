@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """诊断 20261030 物理批空白选择题：跑 recognize_card，吐出选择题块逐格比例。"""
 import sys, os, json
-sys.path.insert(0, r"C:\Users\Tim\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 
 import numpy as np
 import cv2
 from app import omr
 
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 TPL_PATH = os.path.join(BASE, "templates", "通用课时练习卡.json")
 BATCH = os.path.join(BASE, "scans", "物理", "20261030_084737")
 CFG = json.load(open(os.path.join(BASE, "config.json"), encoding="utf-8"))

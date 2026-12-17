@@ -4,7 +4,7 @@ import json
 import os
 import sys
 
-ROOT = "G:/教育项目总汇/本地阅卷"
+ROOT = "C:/liuxing-yuejuan"
 sys.path.insert(0, ROOT)
 from app import omr  # noqa: E402
 from app.image_prep import looks_color, dropout_red  # noqa: E402

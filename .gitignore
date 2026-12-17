@@ -59,7 +59,7 @@ portrait.db
 output/名单_*.csv
 recovery-20261029/
 
-# config.json：机器相关（f1234/Tim 路径不同），各机本地维护，永不入库
+# config.json：机器相关（不同电脑路径不同），各机本地维护，永不入库
 config.json
 
 # v1.30.13 英语 OCR 训练资产

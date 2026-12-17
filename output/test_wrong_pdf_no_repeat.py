@@ -6,7 +6,7 @@
 每一行都把 prefix 拼上，续行于是重复组标题。
 
 跑法：
-    venv-TIM-WORK/Scripts/python.exe output/test_wrong_pdf_no_repeat.py
+    venv/Scripts/python.exe output/test_wrong_pdf_no_repeat.py
 """
 import os
 import sys

@@ -161,21 +161,21 @@ OCR 开放识别稳得多）。产出 `models/cell_clf.json` 后引擎自动改�
 新扫一批英语卡后的流程：
 
     # 1) 采集（没标答也能采，标签会退化为自证，但识别词列是真 OCR 结果）
-    venv-TIM-WORK/Scripts/python.exe ocr_engine/collect_fill_samples.py --fresh \
+    venv/Scripts/python.exe ocr_engine/collect_fill_samples.py --fresh \
         dist/流星阅卷/data/scans/英语/<新批次>
 
     # 2) 按批次反推标答（多数票，落在 output/pilot_fill/key_<批次>.json）
-    venv-TIM-WORK/Scripts/python.exe output/derive_fill_keys.py
+    venv/Scripts/python.exe output/derive_fill_keys.py
 
     # 3) **人工看一眼 key_<批次>.json 对不对**（多数票会被 OCR 误读带偏，
     #    拿不准的题写进 derive_fill_keys.py 的 MANUAL 表）
 
     # 4) 用标答重采这一批（--fresh 只重置这一批，别的批次不受影响）
-    venv-TIM-WORK/Scripts/python.exe ocr_engine/collect_fill_samples.py --fresh \
+    venv/Scripts/python.exe ocr_engine/collect_fill_samples.py --fresh \
         dist/流星阅卷/data/scans/英语/<新批次>
 
     # 5) 清孤儿图
-    venv-TIM-WORK/Scripts/python.exe output/clean_ocr_dataset.py --delete --fast
+    venv/Scripts/python.exe output/clean_ocr_dataset.py --delete --fast
 
 > ⚠ **总数达标 ≠ 换卷子能准**。模型是**按词典分组**的：真正决定效果的
 > 是「下次要用的那套卷子」自己攒了多少条。总数 5000 条但新卷子一条样本

@@ -10,7 +10,7 @@
      清旧主观总分覆盖、重算落盘（_FixDialog 口径一致）。
   4) _delete_card 返回成功与否（预览窗删除本卡据此关窗）。
 
-跑法：venv-TIM-WORK/Scripts/python.exe -X utf8 output/test_v1309.py
+跑法：venv/Scripts/python.exe -X utf8 output/test_v1309.py
 """
 import os
 import sys

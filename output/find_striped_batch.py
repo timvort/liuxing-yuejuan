@@ -34,8 +34,8 @@ def stripe_metric(img):
 
 
 batches = set()
-for pat in ("build-F-GAME/_data_backup/scans/*",
-            "build-TIM-WORK/_data_backup/scans/*",
+for pat in ("build-old-pc/_data_backup/scans/*",
+            "build/_data_backup/scans/*",
             "dist-data-backup-*/scans/*"):
     for d in glob.glob(pat):
         if os.path.isdir(d):

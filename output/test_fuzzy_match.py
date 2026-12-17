@@ -17,7 +17,7 @@
   4. 答对的**不能**被漏判（实测阈值≤2 漏判 0）；
   5. 精确匹配口径 close_match / match_answers **保持原样不动**。
 
-用法：venv-TIM-WORK/Scripts/python.exe output/test_fuzzy_match.py
+用法：venv/Scripts/python.exe output/test_fuzzy_match.py
 """
 import os
 import sys

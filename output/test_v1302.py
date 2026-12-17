@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v1.30.2 回归：打印错题名单（每道选择题按错误选项列出选错学生）。
 
-跑法：venv-TIM-WORK/Scripts/python.exe output/test_v1302.py
+跑法：venv/Scripts/python.exe output/test_v1302.py
 覆盖：grading.wrong_answer_groups 聚合口径（单选/多涂/多选真子集/未涂/
 缺考/全对跳过/int-str 题号/姓名回退考号/组排序）+ build_wrong_pdf 冒烟
 （真出 PDF、pypdfium2 能开）+ MainApp.print_wrong_list 链路（假对话框/

@@ -6,8 +6,8 @@
 暗墨段测 static_zone（印刷文字干扰区 x 范围）。
 
 用法：
-  venv-TIM-WORK/Scripts/python.exe output/calib_sub_static_v1278.py          # 标定并写入模板
-  venv-TIM-WORK/Scripts/python.exe output/calib_sub_static_v1278.py --clear  # 清除 reg_ref/static_zone（改版重印后用）
+  venv/Scripts/python.exe output/calib_sub_static_v1278.py          # 标定并写入模板
+  venv/Scripts/python.exe output/calib_sub_static_v1278.py --clear  # 清除 reg_ref/static_zone（改版重印后用）
 """
 import base64
 import json

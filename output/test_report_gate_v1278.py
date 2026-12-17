@@ -6,7 +6,7 @@
 本测锁定 grading/report 层的分流行为（GUI 层 _report_is_english 返回
 [] / {} 使其它模板天然走以下旧路径）。
 
-运行：venv-TIM-WORK/Scripts/python.exe output/test_report_gate_v1278.py
+运行：venv/Scripts/python.exe output/test_report_gate_v1278.py
 """
 import os
 import sys

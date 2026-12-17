@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """验收：ocr_engine.OcrEngine.word() 真实路径跑 180 格（18 卡 × Q56-65），
-对照人工真值出精确匹配率。用法：venv-TIM-WORK/Scripts/python.exe
+对照人工真值出精确匹配率。用法：venv/Scripts/python.exe
 output/accept_ocr_v6rec.py"""
 import os
 import sys

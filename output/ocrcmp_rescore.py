@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """离线重判分（v1.30.5 二级容错）：用 ocrcmp_results.json 里已存的逐空
 转录按新口径 match_answers 重判，对比旧精确口径的统计——不重跑 OCR。
-跑法：venv-TIM-WORK/Scripts/python.exe -I output/ocrcmp_rescore.py
+跑法：venv/Scripts/python.exe -I output/ocrcmp_rescore.py
 """
 import json
 import os

@@ -3,7 +3,7 @@
 
 标答没存档（老师手涂分条），用「多数学生所写 + 手涂分一致性」反推标答，
 再逐生对比 OCR 分（1.5×判对题数）与手涂分。
-用法：venv-TIM-WORK/Scripts/python.exe output/accept_vs_manual.py
+用法：venv/Scripts/python.exe output/accept_vs_manual.py
 """
 import os
 import sys

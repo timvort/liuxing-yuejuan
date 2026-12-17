@@ -9,7 +9,7 @@ _inject_no_prefix() 用空值覆盖模板自带 student_no_prefix=00064 →
 框已有值（配置/名单/手填）则保持权威；用户运行期主动清空仍可逐位识别。
 
 用假对象直调，不弹 GUI。
-    venv-TIM-WORK/Scripts/python.exe output/test_adopt_template_prefix.py
+    venv/Scripts/python.exe output/test_adopt_template_prefix.py
 """
 import os
 import sys

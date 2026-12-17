@@ -9,7 +9,7 @@
 
 用法：
   A 阶段（本地，无需 key）：
-    venv-TIM-WORK/Scripts/python.exe output/bench_llm_grade_v1279.py prep
+    venv/Scripts/python.exe output/bench_llm_grade_v1279.py prep
   B 阶段（网络实测）：
     ... bench_llm_grade_v1279.py net --key 智谱key [--cards 6] [--workers 3]
   两阶段一起：--stage both

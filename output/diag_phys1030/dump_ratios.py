@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """解剖空白题：对复现的 card4-Q3 / card80-Q2 吐逐格涂点比例与判定链。"""
 import sys, os, json
-sys.path.insert(0, r"C:\Users\Tim\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 import numpy as np
 from app import omr
 
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 TPL_PATH = os.path.join(BASE, "templates", "通用课时练习卡.json")
 BATCH = os.path.join(BASE, "scans", "物理", "20261030_084737")
 template = json.load(open(TPL_PATH, encoding="utf-8"))

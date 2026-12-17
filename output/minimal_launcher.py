@@ -3,7 +3,7 @@ def main():
     try:
         sh=ctypes.windll.shell32
         sh.SetCurrentProcessExplicitAppUserModelID.argtypes=[ctypes.c_wchar_p]
-        sh.SetCurrentProcessExplicitAppUserModelID("Tim.LiuXingYuejuanMin")
+        sh.SetCurrentProcessExplicitAppUserModelID("LiuxingYuejuan.Min")
     except Exception:
         pass
     root=tk.Tk(); root.title('minimal build test')

@@ -7,7 +7,7 @@ import sys
 import cv2
 import numpy as np
 
-ROOT = "G:/教育项目总汇/本地阅卷"
+ROOT = "C:/liuxing-yuejuan"
 sys.path.insert(0, ROOT)
 from app import omr  # noqa: E402
 from app.image_prep import looks_color, dropout_red  # noqa: E402
@@ -64,6 +64,6 @@ for name in ("page_004.jpg", "page_008.jpg", "page_014.jpg"):
         cv2.circle(vis, (int(ox + j * sx), int(oy)), int(rr), (0, 0, 255), 2)
         cv2.circle(vis, (int(ox + j * sx + reg[0]), int(oy + reg[1])),
                    int(rr), (255, 0, 0), 2)
-    outp = "G:/教育项目总汇/本地阅卷/output/dbg_q1_" + name.replace(".jpg", ".png")
+    outp = "C:/liuxing-yuejuan/output/dbg_q1_" + name.replace(".jpg", ".png")
     cv2.imencode(".png", vis[int(oy - 60):int(oy + 60), int(ox - 40):int(ox + 4 * sx + 60)])[1].tofile(outp)
     print("  debug:", outp)

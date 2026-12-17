@@ -15,7 +15,7 @@
      → 分类器只能当「同卷时的辅助识别」，不能当判分口径。
   5. 精确匹配口径 close_match / match_answers 保持原样不动。
 
-用法：venv-TIM-WORK/Scripts/python.exe output/test_ocr_accuracy_v13016.py
+用法：venv/Scripts/python.exe output/test_ocr_accuracy_v13016.py
 """
 import inspect
 import os

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """生成「永远跑最新源码」的流星阅卷快捷方式。
 
-目标：venv-TIM-WORK\\Scripts\\pythonw.exe  参数：<项目根>\\run_latest.py
+目标：venv\\Scripts\\pythonw.exe  参数：<项目根>\\run_latest.py
 图标：仍用打包版 exe 里的流星图标（没有 exe 时用 assets/meteor_melon.ico）
 数据：run_latest.py 会把数据目录指向 dist/流星阅卷/data
 
@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
-PYW = os.path.join(ROOT, "venv-TIM-WORK", "Scripts", "pythonw.exe")
+PYW = os.path.join(ROOT, "venv", "Scripts", "pythonw.exe")
 SCRIPT = os.path.join(ROOT, "run_latest.py")
 EXE = os.path.join(ROOT, "dist", "流星阅卷", "流星阅卷.exe")
 ICO = os.path.join(ROOT, "assets", "meteor_melon.ico")
@@ -59,7 +59,7 @@ def start_menu_dir():
 def _native_create_lnk(lnk, target, args, workdir, icon, desc):
     """用系统 IShellLinkW 建链（纯 ctypes，不依赖 pylnk3）。
 
-    pylnk3.for_file 在中文路径（G:\\教育项目总汇\\...）下会把 PathSegmentEntry
+    pylnk3.for_file 在中文路径（中文目录）下会把 PathSegmentEntry
     按 cp1251 解码，写出的 lnk 连自己都解析不了、双击打不开（2026-11-20 实测）。
     Windows 原生接口没有这个编码问题，且会同时写 LinkTargetIDList。
     """

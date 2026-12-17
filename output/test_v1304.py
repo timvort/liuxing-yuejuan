@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v1.30.4 回归：扫描识别并行化 + 主观题逐题改分 + 补录考号前缀兜底。
 
-跑法：venv-TIM-WORK/Scripts/python.exe output/test_v1304.py
+跑法：venv/Scripts/python.exe output/test_v1304.py
 真 MainApp 链路（同 test_problem_v1301 的最小注入法）：
   1) _apply_score_fix 各题分写回 sub_scores → 求和/总分/Z 列口径；
   2) 各题分改动清旧「主观总分」覆盖；只改总分仍走 overrides（旧口径）；

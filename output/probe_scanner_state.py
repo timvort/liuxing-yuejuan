@@ -2,7 +2,7 @@
 """只读诊断：通过 WIA 读取佳能 DR-G2090 当前状态，并尝试扫 1 页验证通道。
 
 不放纸也能跑：没纸时会明确返回"进纸器空"，不会造成误扫。
-用法：venv-TIM-WORK\Scripts\python.exe output\probe_scanner_state.py
+用法：venv\Scripts\python.exe output\probe_scanner_state.py
 """
 import sys
 import os

@@ -8,7 +8,7 @@
   「答错了 techniques」），训练集被污染。
 
 用法：
-    venv-TIM-WORK/Scripts/python.exe output/derive_fill_keys.py
+    venv/Scripts/python.exe output/derive_fill_keys.py
 产出：
     output/pilot_fill/key_<批次>.json   如 key_20261029_102756.json
 """

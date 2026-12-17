@@ -9,7 +9,7 @@
         python publish_update.py --include _internal templates
     程序会把这些目录也打进更新包（_internal 约 271MB，Gitee 单附件上限
     100MB，超限时脚本会明确报错并提示拆分/改走完整包）。
-  * 分发仓公开，只放更新包 zip 与 latest.json；代码仓保持私有。
+  * 分发仓公开，只放更新包 zip 与 latest.json；OWNER 用环境变量 GITEE_OWNER 指定。
 
 用法：python publish_update.py [--include 目录名 ...] [--notes "说明"] [--no-build]
 """
@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
 DIST_REPO = "liuxing-yuejuan-dist"
-OWNER = "timvort"
+OWNER = os.environ.get("GITEE_OWNER") or "your-gitee-name"
 EXE_NAME = "流星阅卷.exe"
 
 

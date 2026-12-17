@@ -4,7 +4,7 @@
 覆盖：normalize_word 数字前缀、_prep_cell 遮题号/去下划线、word() 三级
 路由（v6 主路→v4 兜底→空串不抛）、grade_fill 判分+样本落盘、真模型
 冒烟（rapidocr 3.x 未装时自动降级为「兜底可用」断言）。
-运行：venv-TIM-WORK/Scripts/python.exe output/test_ocr_v6rec.py
+运行：venv/Scripts/python.exe output/test_ocr_v6rec.py
 """
 import os
 import sys

@@ -194,6 +194,6 @@ def import_yjjl(path, out_path=None, name=None, save=True):
 
 if __name__ == "__main__":
     src = sys.argv[1] if len(sys.argv) > 1 else \
-        r"C:\Users\f1234\Desktop\1111.txt"
+        r"C:\liuxing-yuejuan\1111.txt"
     t, info = import_yjjl(src)
     print(info)

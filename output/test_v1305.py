@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v1.30.5 回归：预览原图窗口改学号/改分 + 大模型提示随模型刷新。
 
-跑法：venv-TIM-WORK/Scripts/python.exe output/test_v1305.py
+跑法：venv/Scripts/python.exe output/test_v1305.py
   1) llm_model_hint_text / llm_progress_text 纯函数文案（不缓存旧模型）；
   2) _update_llm_progress 每次刷新现读 cfg["llm"]["model"]；
   3) _viewer_card_idx 图片路径 → omr_results 下标；

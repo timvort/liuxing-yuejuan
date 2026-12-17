@@ -14,7 +14,7 @@
   4. 没填标准答案 → 不猜分（sub_scores=None + flag）；
   5. GUI 模式白名单含 fill_ocr，且前置检查能说清缺什么。
 
-用法：venv-TIM-WORK/Scripts/python.exe output/test_fill_ocr.py
+用法：venv/Scripts/python.exe output/test_fill_ocr.py
 """
 import json
 import os

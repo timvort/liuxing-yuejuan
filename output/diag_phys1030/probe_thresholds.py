@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """标定 _reg_shift_skip_grids 门槛：打印各页顶部块/考号区 标称 vs 平移后评分。"""
 import sys, os, json, glob
-sys.path.insert(0, r"C:\Users\Tim\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 import numpy as np
 from app import omr
 
-BASE = r"C:\Users\Tim\脚本\本地阅卷\dist\流星阅卷\data"
+BASE = r"C:\liuxing-yuejuan\dist\流星阅卷\data"
 TPL = json.load(open(os.path.join(BASE, "templates", "通用课时练习卡.json"),
                      encoding="utf-8"))
 BATCH = os.path.join(BASE, "scans", "物理", "20261030_084737")

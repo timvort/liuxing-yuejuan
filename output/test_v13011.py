@@ -9,7 +9,7 @@
   3) 客观分格就地改分：_apply_obj_only_fix 写 overrides["客观分"]、
      v=None 清覆盖恢复识别值、零改动返回 False、无考号拒绝。
 
-跑法：venv-TIM-WORK/Scripts/python.exe -X utf8 output/test_v13011.py
+跑法：venv/Scripts/python.exe -X utf8 output/test_v13011.py
 """
 import inspect
 import os

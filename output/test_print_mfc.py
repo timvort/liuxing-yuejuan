@@ -17,7 +17,7 @@ win32ui.pyd 却没有 mfc140u.dll。开发机 System32 里有它所以本机一�
   3) 报错文案能告诉老师「缺 MFC 运行库 / 没有能代打 PDF 的程序」怎么解决。
 
 跑法：
-    venv-TIM-WORK/Scripts/python.exe output/test_print_mfc.py
+    venv/Scripts/python.exe output/test_print_mfc.py
 """
 import inspect
 import os

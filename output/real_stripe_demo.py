@@ -14,7 +14,7 @@ import cv2
 from app.image_prep import fix_stripe_defects
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BATCH = os.path.join(ROOT, "build-F-GAME", "_data_backup", "scans",
+BATCH = os.path.join(ROOT, "build-old-pc", "_data_backup", "scans",
                      "20261014_131156")
 OUT = os.path.join(ROOT, "output")
 

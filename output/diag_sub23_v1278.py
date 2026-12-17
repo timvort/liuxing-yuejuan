@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """诊断主观2/主观3分数条读不出的问题（2026-10-29 英语批 21 张实扫）。
 
-用法：venv-TIM-WORK/Scripts/python.exe output/diag_sub23_v1278.py [考号 ...]
+用法：venv/Scripts/python.exe output/diag_sub23_v1278.py [考号 ...]
 不带参数则跑全部 21 张，对每张打印主观2/3 的逐格涂黑比例与判定结果，
 并把分数条区域裁大图存 output/diag_sub23/ 便于人眼对照。
 """

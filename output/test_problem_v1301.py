@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v1.30.1 回归：问题卡不计入成绩（修复后重算自动计入）。
 
-跑法：venv-TIM-WORK/Scripts/python.exe output/test_problem_v1301.py
+跑法：venv/Scripts/python.exe output/test_problem_v1301.py
 用真 MainApp 实例走 _process_results 全链路（previous tests 用假对象，
 这里链路横跨 _abnormal_index/render/stats，用真类+最小注入）。
 """

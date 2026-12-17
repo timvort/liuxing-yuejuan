@@ -62,12 +62,12 @@ def create_link(lnk, target, args=None, workdir=None, icon=None, icon_index=0,
 
 if __name__ == "__main__":
     import os, sys
-    sys.path.insert(0, "G:/教育项目总汇/本地阅卷")
-    root = "G:/教育项目总汇/本地阅卷"
-    lnk = "C:/Users/Tim/Desktop/流星阅卷.lnk"
+    sys.path.insert(0, "C:/liuxing-yuejuan")
+    root = "C:/liuxing-yuejuan"
+    lnk = "C:/liuxing-yuejuan/流星阅卷.lnk"
     create_link(
         lnk,
-        os.path.join(root, "venv-TIM-WORK", "Scripts", "pythonw.exe"),
+        os.path.join(root, "venv", "Scripts", "pythonw.exe"),
         args='"' + os.path.join(root, "run_latest.py") + '"',
         workdir=root,
         icon=os.path.join(root, "dist", "流星阅卷", "流星阅卷.exe"),

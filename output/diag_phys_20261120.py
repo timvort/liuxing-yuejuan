@@ -7,7 +7,7 @@ import sys
 import cv2
 import numpy as np
 
-ROOT = "G:/教育项目总汇/本地阅卷"
+ROOT = "C:/liuxing-yuejuan"
 sys.path.insert(0, ROOT)
 from app.omr import read_options_grid  # noqa: E402
 

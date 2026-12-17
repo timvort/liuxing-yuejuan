@@ -21,7 +21,7 @@ win = tk.Toplevel(root)
 app = calib_gui.CalibApp(win)
 
 # 1) 载入（= _scan_worker 扫描存盘后 _safe_load 的同一条路径）
-IMG = r"C:\Users\Tim\Desktop\通用答题卡.jpg"
+IMG = r"C:\liuxing-yuejuan\通用答题卡.jpg"
 if not os.path.exists(IMG):
     print("SKIP 桌面标定图「通用答题卡.jpg」已不在（一次性手工脚本，非回归项）")
     sys.exit(0)

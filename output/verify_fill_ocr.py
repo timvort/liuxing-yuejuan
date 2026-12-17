@@ -9,7 +9,7 @@
   ⑤ 与人工标注真值比对：答对/答错/未作答的判定
   ⑥ 现有 none/omr/llm 三条路径没被改动
 
-用法：venv-TIM-WORK/Scripts/python.exe output/verify_fill_ocr.py
+用法：venv/Scripts/python.exe output/verify_fill_ocr.py
 """
 import json
 import os

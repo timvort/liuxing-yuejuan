@@ -2,7 +2,7 @@
 """验收：填空主观1 整行识别（用户方案：横切成上下两块，每块 5 题一把
 识别，按印刷题号切分）vs 按格切（旧）——同 18 卡，自动给分代理口径。
 
-用法：venv-TIM-WORK/Scripts/python.exe output/accept_ocr_band.py
+用法：venv/Scripts/python.exe output/accept_ocr_band.py
 """
 import os
 import sys

@@ -10,8 +10,7 @@
     不重复下发 271MB 的 _internal。
 
 分发仓（公开，仅含发布包 zip 与 latest.json；不含代码/学生数据/密钥）：
-  https://gitee.com/timvort/liuxing-yuejuan-dist
-代码仓 liuxing-yuejuan 保持私有。
+  把 MANIFEST_URL 改成自己的分发地址即可（打包/上传可参考 publish_update.py）。
 """
 import json
 import os
@@ -24,7 +23,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-MANIFEST_URL = "https://gitee.com/timvort/liuxing-yuejuan-dist/raw/master/latest.json"
+MANIFEST_URL = "https://gitee.com/your-gitee-name/liuxing-yuejuan-dist/raw/master/latest.json"
 UPDATE_DIR_NAME = "update"
 EXE_NAME = "流星阅卷.exe"
 # data/ 下的东西（名单/成绩/配置/模板/画像/扫描图）绝不覆盖——替换脚本以此为准。

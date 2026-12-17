@@ -7,11 +7,11 @@ import sys
 import numpy as np
 import cv2
 
-sys.path.insert(0, r"C:\Users\Tim\Desktop\脚本\本地阅卷")
+sys.path.insert(0, r"C:\liuxing-yuejuan")
 from app import omr, template as tmpl
 
-IMG = r"C:\Users\Tim\Desktop\通用答题卡.jpg"
-OUT = r"C:\Users\Tim\Desktop\脚本\本地阅卷\output"
+IMG = r"C:\liuxing-yuejuan\通用答题卡.jpg"
+OUT = r"C:\liuxing-yuejuan\output"
 
 img = omr.load_image(IMG)
 H, W = img.shape[:2]
@@ -205,7 +205,7 @@ t["score_scheme"]["subjective_max"] = {"主观1": 25, "主观2": 25}
 t["score_scheme"]["objective_per_question"] = 1.0
 
 tmpl.normalize_pixel_grids(t, W, H)
-out_json = r"C:\Users\Tim\Desktop\脚本\本地阅卷\templates\通用课时练习卡.json"
+out_json = r"C:\liuxing-yuejuan\templates\通用课时练习卡.json"
 tmpl.save_template(t, out_json)
 print(f"\n模板已保存: {out_json}")
 

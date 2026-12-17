@@ -14,7 +14,7 @@
     真值分布：答对 34 / 答错 32 / 空白 16
     模糊匹配阈值≤2：自动判 47 格，准确率 95.7%，漏判 0
 
-用法：venv-TIM-WORK/Scripts/python.exe output/exp_no_reject.py
+用法：venv/Scripts/python.exe output/exp_no_reject.py
 """
 import os
 import sys

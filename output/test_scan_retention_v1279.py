@@ -6,7 +6,7 @@
 - 不按当前时间往前推：9 月的批次只要还在「最近 3 个扫描日」内就保留；
 - 调试图/录入记录跟随同一策略；英语的调试图与记录不动。
 
-运行：venv-TIM-WORK/Scripts/python.exe output/test_scan_retention_v1279.py
+运行：venv/Scripts/python.exe output/test_scan_retention_v1279.py
 """
 import json
 import os

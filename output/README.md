@@ -57,28 +57,28 @@ _archive/
 
 ```bash
 # 全量回归（脚本自动发现 + app.selftest）
-venv-TIM-WORK/Scripts/python.exe output/run_all_tests.py
+venv/Scripts/python.exe output/run_all_tests.py
 
 # 单跑一个
-venv-TIM-WORK/Scripts/python.exe output/test_report_sub_split_v1277.py
+venv/Scripts/python.exe output/test_report_sub_split_v1277.py
 
 # 本轮修复的专项验证
-venv-TIM-WORK/Scripts/python.exe output/verify_fix1.py   # 满分链 / 分数段 / sub_cols
-venv-TIM-WORK/Scripts/python.exe output/verify_fix2.py   # storage 裁剪 / 合并语义
+venv/Scripts/python.exe output/verify_fix1.py   # 满分链 / 分数段 / sub_cols
+venv/Scripts/python.exe output/verify_fix2.py   # storage 裁剪 / 合并语义
 
 # 英语 OCR 链路（v1.30.13）
-venv-TIM-WORK/Scripts/python.exe output/test_ocr_v13013.py    # 采集/特征/分类器/打包接线
-venv-TIM-WORK/Scripts/python.exe output/verify_ocr_clf.py     # 严格分组交叉验证（真实水平）
-venv-TIM-WORK/Scripts/python.exe output/derive_fill_keys.py   # 按批次反推填空标答
-venv-TIM-WORK/Scripts/python.exe output/clean_ocr_dataset.py   # 清理孤儿图（--delete 才真删）
-venv-TIM-WORK/Scripts/python.exe output/exp_why_not_total.py  # 实验：为什么不能只看总样本数
+venv/Scripts/python.exe output/test_ocr_v13013.py    # 采集/特征/分类器/打包接线
+venv/Scripts/python.exe output/verify_ocr_clf.py     # 严格分组交叉验证（真实水平）
+venv/Scripts/python.exe output/derive_fill_keys.py   # 按批次反推填空标答
+venv/Scripts/python.exe output/clean_ocr_dataset.py   # 清理孤儿图（--delete 才真删）
+venv/Scripts/python.exe output/exp_why_not_total.py  # 实验：为什么不能只看总样本数
 
 # 英语填空模糊匹配（v1.30.14，主路线）
-venv-TIM-WORK/Scripts/python.exe output/test_fuzzy_match.py   # 模糊匹配判分回归
-venv-TIM-WORK/Scripts/python.exe output/exp_fuzzy_match.py    # 模糊匹配 + 拒识阈值
-venv-TIM-WORK/Scripts/python.exe output/exp_fuzzy_match2.py   # 前缀匹配/分层/阈值对比
-venv-TIM-WORK/Scripts/python.exe output/exp_gt_confusion.py   # 人工真值 → 混淆矩阵
-venv-TIM-WORK/Scripts/python.exe output/exp_band_vs_cell.py   # 整带 vs 逐格识别
+venv/Scripts/python.exe output/test_fuzzy_match.py   # 模糊匹配判分回归
+venv/Scripts/python.exe output/exp_fuzzy_match.py    # 模糊匹配 + 拒识阈值
+venv/Scripts/python.exe output/exp_fuzzy_match2.py   # 前缀匹配/分层/阈值对比
+venv/Scripts/python.exe output/exp_gt_confusion.py   # 人工真值 → 混淆矩阵
+venv/Scripts/python.exe output/exp_band_vs_cell.py   # 整带 vs 逐格识别
 ```
 
 ## 共用小工具

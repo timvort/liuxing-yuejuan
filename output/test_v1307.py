@@ -12,7 +12,7 @@ aligned_aspect 声明。
 纠偏后印刷配准失败 + 纠偏前配准成功）→ 回退纠偏前图走旋转兜底；
 gui._on_tpl_select 补 _inject_no_prefix；物理模板声明 aligned_aspect。
 
-跑法：venv-TIM-WORK/Scripts/python.exe -X utf8 output/test_v1307.py
+跑法：venv/Scripts/python.exe -X utf8 output/test_v1307.py
   1) 8 张坏页（dropout 精确复刻桥接路径）：考号全部恢复 00064 前缀 +
      回退旗标在场；
   2) 好页零回归：page_001（dropout）与 page_025（灰度）读数与批次一致；

@@ -6,7 +6,7 @@
   * 数据：仍用 dist/流星阅卷/data 里已经录入好的模板、名单、成绩、画像库
     ——通过 LOCAL_GRADER_DATA 指定，源码/数据分离，不会读空壳目录。
 
-只有 venv-TIM-WORK 不存在时才退回系统 python。启动失败写错误文件，
+只有 venv 不存在时才退回系统 python。启动失败写错误文件，
 避免 pythonw.exe 无控制台时「点了没反应」无从排查。
 """
 import os

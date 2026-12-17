@@ -136,8 +136,7 @@
 └── README.md
 ```
 
-> 版本历史文档（任务单/完成报告/验收报告）已归档到 `docs/history/`，
-> 根目录不再堆。文档索引见 [`docs/README.md`](docs/README.md)。
+> 文档索引见 [`docs/README.md`](docs/README.md)。
 
 ---
 
